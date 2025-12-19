@@ -1,0 +1,61 @@
+---
+# Repository Metadata
+# Per project instructions: MkDocs + Material theme, YAML frontmatter validation
+
+repository:
+  name: "dotnet-codespaces-mongodb-api"
+  full_name: "lboening/dotnet-codespaces-mongodb-api"
+  description: ""
+  url: "https://github.com/lboening/dotnet-codespaces-mongodb-api"
+  default_branch: "main"
+
+metadata:
+  title: "dotnet-codespaces-mongodb-api"
+  description: ""
+  authors: ["Luke Boening"]
+  tags: []
+  keywords: []
+  topics: []
+  categories: []
+  status: "active"
+  last_updated: "2025-12-18"
+  review_cycle_days: 90
+
+technical:
+  language: "HTML"
+  languages: []
+  framework: ""
+  dependencies: []
+
+documentation:
+  readme: "README.md"
+  docs_site: ""
+  wiki_enabled: false
+  
+organization:
+  visibility: "public"
+  archived: false
+  disabled: false
+  fork: false
+  
+features:
+  has_issues: true
+  has_projects: true
+  has_downloads: true
+  has_pages: false
+
+statistics:
+  stars: 0
+  forks: 0
+  watchers: 0
+  open_issues: 0
+  size_kb: 721
+  created_at: "03/07/2025 14:49:37"
+  updated_at: "03/19/2025 16:06:45"
+
+links:
+  homepage: ""
+  clone_url: "https://github.com/lboening/dotnet-codespaces-mongodb-api.git"
+  ssh_url: "git@github.com:lboening/dotnet-codespaces-mongodb-api.git"
+---
+
